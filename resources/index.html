@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="canonical" href="https://accidentallearning.org/resources/">
+<meta name="description" content="Products from Accidental Learning and the learning tools our family uses and recommends.">
+<meta name="theme-color" content="#f4efe4">
+<title>Our Picks | Accidental Learning</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,500&display=swap">
+<script src="/assets/data/resources.js"></script>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:'Outfit',system-ui,sans-serif;color:#1d1b18;background:#f4efe4;min-height:100vh}
+  .wrap{max-width:880px;margin:0 auto;padding:2.4rem 1.4rem 3rem}
+  .back{color:#8a7a5c;text-decoration:none;font-weight:700;font-size:.88rem}
+  .kicker{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:#b07a2a;font-weight:800;margin-top:2rem}
+  h1{font-family:'Fraunces',serif;font-weight:800;font-size:clamp(2.4rem,6vw,3.8rem);line-height:1;margin:.4rem 0 1rem}
+  .letter{font-family:'Fraunces',serif;font-style:italic;font-size:1.15rem;line-height:1.55;color:#4a4236;border-left:3px solid #d9b26a;padding-left:1.1rem;margin:0 0 2.4rem}
+  .sect{font-family:'Fraunces',serif;font-weight:600;font-size:1.4rem;border-bottom:1px solid #d8cfbb;padding-bottom:.4rem;margin:2.4rem 0 1rem}
+  .sect small{font-family:'Outfit',sans-serif;font-size:.8rem;font-weight:600;color:#8a7f6a;margin-left:.5rem}
+
+  /* our products */
+  .hero{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+  .h{background:#fff;border-radius:14px;padding:1.2rem;box-shadow:0 1px 0 #e3dccb,0 10px 24px rgba(60,40,10,.08);display:flex;flex-direction:column}
+  .h .art{font-size:3rem;display:block;margin-bottom:.6rem}
+  .h .thumb{display:block;width:100%;aspect-ratio:11/16;object-fit:contain;background:#faf8f3;border-radius:10px;border:1px solid #eee6d4;margin-bottom:.9rem}
+  .h .n{font-family:'Fraunces',serif;font-weight:800;font-size:1.3rem;line-height:1.15}
+  .h .why{font-size:.88rem;color:#5c5446;margin:.4rem 0 1rem;flex:1}
+  .btn{align-self:flex-start;border:none;cursor:pointer;font:inherit;background:#1d1b18;color:#f4efe4;font-weight:700;font-size:.85rem;padding:.55rem 1rem;border-radius:999px;transition:.15s}
+  .btn:hover{background:#b07a2a}
+  .btn.done{background:#2a5c3f;cursor:default}
+
+  /* picks */
+  .li{display:flex;align-items:center;gap:1rem;padding:.95rem .4rem;border-bottom:1px solid #e6dfcf;text-decoration:none;color:inherit;border-radius:8px}
+  .li:hover{background:#fbf8f1}
+  .li .art{font-size:1.9rem;flex:0 0 2.4rem;text-align:center}
+  .li .t{flex:1}
+  .li .n{font-weight:800}
+  .li .by{color:#8a7f6a;font-weight:500;font-size:.85rem}
+  .li .why{font-size:.9rem;color:#5c5446}
+  .li .arr{color:#b07a2a;font-weight:800;white-space:nowrap;font-size:.88rem}
+
+  /* preorder dialog */
+  dialog{border:none;border-radius:16px;padding:1.6rem 1.6rem 1.4rem;width:min(420px,92vw);box-shadow:0 24px 60px rgba(30,20,5,.35);font-family:inherit;color:inherit;background:#fffdf8}
+  dialog::backdrop{background:rgba(29,27,24,.45)}
+  dialog h2{font-family:'Fraunces',serif;font-weight:800;margin:0 0 .3rem;font-size:1.5rem}
+  dialog p{margin:0 0 1rem;color:#5c5446;font-size:.92rem;line-height:1.45}
+  dialog label{display:block;font-weight:700;font-size:.82rem;margin:.7rem 0 .25rem}
+  dialog label span{font-weight:500;color:#8a7f6a}
+  dialog input{width:100%;font:inherit;font-size:1rem;padding:.6rem .7rem;border:1.5px solid #d8cfbb;border-radius:10px;background:#fff}
+  dialog input:focus{outline:none;border-color:#b07a2a}
+  .row{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem}
+  .ghost{background:#ece5d6;color:#5c5446}
+  .ghost:hover{background:#e0d7c3}
+  .err{color:#a3261b;font-size:.85rem;min-height:1.2em;margin-top:.6rem}
+  .fine{font-size:.75rem;color:#8a7f6a;margin-top:.8rem}
+  @media(max-width:700px){.hero{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="/">&larr; Accidental Learning</a>
+  <div class="kicker">From our homeschool to yours</div>
+  <h1>Our Picks</h1>
+  <p class="letter">A few things we're making ourselves, plus the stuff our family actually uses when the screens are off. Every purchase here helps keep the games on this site free.</p>
+
+  <div class="sect">Made by us <small>coming soon</small></div>
+  <div class="hero" id="products"></div>
+
+  <div class="sect">Things we love</div>
+  <div id="picks"></div>
+
+</div>
+
+<dialog id="dlg">
+  <form id="form" method="dialog" novalidate>
+    <h2 id="dlgTitle">Preorder</h2>
+    <p>No payment now. Leave your info and we'll reach out as soon as it's ready.</p>
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" autocomplete="email" required>
+    <label for="phone">Phone <span>(optional, for a text when it's ready)</span></label>
+    <input id="phone" name="phone" type="tel" autocomplete="tel">
+    <div class="err" id="err" role="alert"></div>
+    <div class="row">
+      <button type="button" class="btn ghost" id="cancel">Cancel</button>
+      <button type="submit" class="btn" id="submit">Save my spot</button>
+    </div>
+    <div class="fine">We'll only use this to tell you about this product. Never sold or shared.</div>
+  </form>
+</dialog>
+
+<script>
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const DONE_KEY = 'al_preordered';
+  const done = new Set(JSON.parse(localStorage.getItem(DONE_KEY) || '[]'));
+
+  document.getElementById('products').innerHTML = PRODUCTS.map(p => `
+    <div class="h">${p.img
+        ? `<img class="thumb" src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy" onerror="this.outerHTML='<span class=&quot;art&quot; aria-hidden=&quot;true&quot;>${p.emoji}</span>'">`
+        : `<span class="art" aria-hidden="true">${p.emoji}</span>`}
+      <div class="n">${esc(p.name)}</div><div class="why">${esc(p.blurb)}</div>
+      <button class="btn${done.has(p.id) ? ' done' : ''}" data-id="${p.id}">${done.has(p.id) ? "&#10003; You're on the list" : 'Preorder (no payment)'}</button>
+    </div>`).join('');
+
+  document.getElementById('picks').innerHTML = PICKS.map(r => `
+    <a class="li" href="${esc(r.url)}" target="_blank" rel="sponsored nofollow noopener">
+      <span class="art" aria-hidden="true">${r.emoji}</span>
+      <div class="t"><span class="n">${esc(r.name)}</span> <span class="by">${r.by ? 'by ' + esc(r.by) : ''}</span><div class="why">${esc(r.why)}</div></div>
+      <span class="arr">Take a look &rarr;</span></a>`).join('');
+
+
+  // ---- preorder flow ----
+  const dlg = document.getElementById('dlg'), form = document.getElementById('form');
+  const err = document.getElementById('err'), submit = document.getElementById('submit');
+  let current = null;
+
+  document.getElementById('products').addEventListener('click', e => {
+    const b = e.target.closest('button[data-id]');
+    if (!b || b.classList.contains('done')) return;
+    current = PRODUCTS.find(p => p.id === b.dataset.id);
+    document.getElementById('dlgTitle').textContent = 'Preorder ' + current.name;
+    err.textContent = '';
+    dlg.showModal();
+    document.getElementById('email').focus();
+  });
+  document.getElementById('cancel').onclick = () => dlg.close();
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const email = form.email.value.trim(), phone = form.phone.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(email)) { err.textContent = 'Please enter a valid email.'; return; }
+    submit.disabled = true; submit.textContent = 'Saving...'; err.textContent = '';
+    try {
+      const res = await fetch('/api/preorder', {
+        method: 'POST', headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ product: current.id, email, phone }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(data.error || 'Could not save right now, please try again.');
+      done.add(current.id);
+      localStorage.setItem(DONE_KEY, JSON.stringify([...done]));
+      const b = document.querySelector(`button[data-id="${current.id}"]`);
+      b.classList.add('done'); b.innerHTML = "&#10003; You're on the list";
+      dlg.close();
+    } catch (ex) {
+      err.textContent = ex.message;
+    } finally {
+      submit.disabled = false; submit.textContent = 'Save my spot';
+    }
+  });
+</script>
+</body>
+</html>

@@ -140,6 +140,8 @@
   /* Vertically center the "buried" line in the gap between the tiles and the Morse row.
      The clue is pinned to the bottom of the band so it never shifts the sentence off-center. */
   .buried-band{position:relative;display:flex;align-items:center;justify-content:center;min-height:8rem;}
+  .picks-link{display:block;width:max-content;margin:1.6rem auto 0;color:#6e6b66;font-size:.8rem;font-weight:600;text-decoration:none;letter-spacing:.04em;}
+  .picks-link:hover{color:#d9b26a;}
   .foot{text-align:center;margin:0;color:#9d9a94;font-weight:600;font-size:.95rem;}
   .foot a{color:#9d9a94;}
 
@@ -327,6 +329,7 @@
       <div class="invisible-clue">type &ldquo;treasure&rdquo;</div>
     </div>
     <div class="morse" id="morse" aria-hidden="true"></div>
+    <a class="picks-link" href="/resources/">our picks</a>
     </div><!-- /.home-main -->
     <aside class="home-rail" id="lbRail" aria-label="Live leaderboards"></aside>
     </div><!-- /.home-cols -->

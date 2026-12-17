@@ -19,3 +19,13 @@ CREATE TABLE IF NOT EXISTS rate (
   ts    INTEGER NOT NULL,
   count INTEGER NOT NULL
 );
+
+-- No-payment preorders from /resources (also auto-created by functions/api/preorder.js).
+CREATE TABLE IF NOT EXISTS preorders (
+  id      INTEGER PRIMARY KEY AUTOINCREMENT,
+  product TEXT    NOT NULL,            -- novels | novels-jr | circa
+  email   TEXT    NOT NULL,
+  phone   TEXT    NOT NULL DEFAULT '',
+  ts      INTEGER NOT NULL,            -- ms epoch of first signup
+  UNIQUE(product, email)
+);
